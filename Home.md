@@ -4,7 +4,7 @@
 
 * [Here you can find any (_hopefully_) needed information about ColdBits](https://github.com/Cold-Development/ColdBits/wiki/Information)
 
-### 🪙 **ColdBitsAPI**
+### ✔ **ColdBitsAPI**
 
 * [ColdBitsAPI to hook your plugin into ColdBits plugin](https://github.com/Cold-Development/ColdBits/wiki/ColdBits-API)
 
@@ -15,3 +15,7 @@
 ### 🔁 **`MySQL` and `SQLite` database migration**
 
 * [**Migrate** MySQL and SQLite database for ColdBits plugin](https://github.com/Cold-Development/ColdBits/wiki/MySQL-and-SQLite-database-migration)
+
+### 🔐 Setup **`MySQL` database**
+
+* [**Setup** MySQL database for ColdBits plugin](https://github.com/Cold-Development/ColdBits/wiki/Setup-MySQL-database)
