@@ -12,7 +12,7 @@ On your server, execute the following command to export your data:
 - save the exported data `storage.yml`
 - locate the ``storage.yml`` file created by the export command and save it in a secure location (you will need this later)
 - navigate to your server’s `~/plugins` folder
-- install Cold Development’s PremiumPoints
+- install ColdBits
 - download ``ColdBits.jar``
 - drag and drop the file into your server's plugins folder
 - start the server. This will generate a `~./ColdBits` folder
