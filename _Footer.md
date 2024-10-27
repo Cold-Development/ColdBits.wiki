@@ -1,1 +1,1 @@
-<center>Cold Development ❄</center>
+Cold Development ❄
