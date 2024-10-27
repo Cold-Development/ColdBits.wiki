@@ -1,25 +1,22 @@
 [![ColdBits](https://imgur.com/RN0PdF0.png)](https://github.com/Cold-Development/ColdBits)<br>
 --
-* You can use ColdBitsAPI to hook your plugin into it.<br>
-* This API is good to use since `org.black_ixx`'s API (_original creator_) is proxied in `dev.padrewin`.<br>
-* This meaning that, if you change ColdBits plugins, there are NO changes in how other plugins will work with ColdBits. (_nothing will break_)
+## 👾 What is ColdBits?
+ColdBits is a currency Minecraft plugin, adding the ability to manager points for every player, with SQLite and MySQL database support.<br>
+This plugin is supporting **SQLite** and **MySQL** database. Default will be SQLite but can be edited in `config.yml` file.
+* This is a plugin based on `ColdDev` library.
 
-## MAVEN
+---
+## 🛡️ SUPPORT
+If you need any help with ColdBits plugin, including any questions bugs or just chatting, join our [Discord server](https://discord.colddev.dev). Support is granted through Discord faster than anywhere else.
 
-### Add to `pom.xml` as **dependency**.
-```pom.xml
-<dependency>
-  <groupId>dev.padrewin</groupId>
-  <artifactId>coldbits</artifactId>
-  <version>${version}</version>
-</dependency>
-```
-- check latest API version [**here**](https://hub.colddev.dev/#browse/browse:public-releases:dev%2Fpadrewin%2Fcoldbits)
+---
+## 📈 Download & Installation
+1. Visit [GitHub release](https://github.com/Cold-Development/ColdBits/releases) page.
+2. Download the plugin.
+3. Put the `.jar` file in your `~/plugins` folder.
+4. Start up the server.<br>
+After finishing these steps, you should be able to see `~/plugins/ColdBits` directory, which contains all files that may interest you.<br>
 
-### Add to `pom.xml` as **repository**.
-```pom.xml
-<repository>
-   <id>colddev-repo</id>
-   <url>https://repo.colddev.dev</url>
-</repository>
-```
+---
+## 🤝 Dependencies
+None! This plugin support Vault and PlaceholderAPI. Hook for Vault is disabled by default but can be enabled later in `config.yml` file.
