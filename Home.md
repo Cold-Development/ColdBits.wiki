@@ -6,7 +6,7 @@
 
 ### 🪙 **ColdBitsAPI**
 
-* [ColdBitsAPI to hook your plugin into PremiumPoints plugin](https://github.com/Cold-Development/ColdBits/wiki/ColdBits-API)
+* [ColdBitsAPI to hook your plugin into ColdBits plugin](https://github.com/Cold-Development/ColdBits/wiki/ColdBits-API)
 
 ### 💻 **Database setup**
 
